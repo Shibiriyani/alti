@@ -1,8 +1,8 @@
 /* ALTI, 3D robot that follows the cursor.
-   Modeled on the robot in the ALTI logo. Three.js is bundled locally in assets/vendor. */
+   Modeled on the robot in the ALTI logo. Three.js files sit next to this file. */
 import * as THREE from 'three';
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RoundedBoxGeometry } from 'three/addons/RoundedBoxGeometry.js';
+import { RoomEnvironment } from 'three/addons/RoomEnvironment.js';
 
 const stage = document.getElementById('robot-stage');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
